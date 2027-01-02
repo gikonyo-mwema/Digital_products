@@ -1,0 +1,45 @@
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-background: var(--dp-bg);
+  --color-surface: var(--dp-surface);
+  --color-surface-muted: var(--dp-surface-muted);
+  --color-foreground: var(--dp-fg);
+  --color-muted: var(--dp-fg-muted);
+  --color-subtle: var(--dp-fg-subtle);
+  --color-border: var(--dp-border);
+  --color-border-strong: var(--dp-border-strong);
+  --color-accent: var(--dp-accent);
+  --color-accent-hover: var(--dp-accent-hover);
+  --color-accent-soft: var(--dp-accent-soft);
+  --color-accent-foreground: var(--dp-accent-fg);
+  --font-sans: var(--dp-font-sans, "Inter", ui-sans-serif, system-ui, sans-serif);
+  --font-mono: var(--dp-font-mono, ui-monospace, SFMono-Regular, Menlo, monospace);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--dp-bg);
+  color: var(--dp-fg);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dp-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--dp-grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--dp-grid-line) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.dp-card-shadow {
+  box-shadow: 0 1px 2px rgb(15 23 42 / 0.04), 0 12px 32px -12px rgb(15 23 42 / 0.08);
+}
+
+.dark .dp-card-shadow {
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.4), 0 20px 44px -18px rgb(0 0 0 / 0.65);
+}

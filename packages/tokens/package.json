@@ -1,0 +1,9 @@
+{
+  "name": "@dp/tokens",
+  "version": "1.0.0",
+  "private": true,
+  "exports": {
+    "./base.css": "./src/base.css",
+    "./themes/saas-minimal.css": "./src/themes/saas-minimal.css"
+  }
+}

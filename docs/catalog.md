@@ -17,7 +17,7 @@ Status legend: `Planned` · `In Progress` · `Ready to Bundle` · `Published`
 
 | # | Working Name | Slug | Angle / Key Sections | Target Platforms | Status |
 |---|---|---|---|---|---|
-| 5 | LaunchPulse SaaS | `launchpulse` | Modern SaaS hero, feature bento grid, pricing toggle, FAQ | Next.js, Astro, Static HTML | Planned |
+| 5 | LaunchKit SaaS | `launchkit` | Modern SaaS hero, dashboard preview, feature bento, pricing toggle, FAQ | Next.js, Static HTML | Ready to Bundle |
 | 6 | AI Product Studio | `ai-tool-launch` | Dark-mode AI UI showcase, interactive demo block, waitlist | Next.js, Framer/Webflow | Planned |
 | 7 | DevTools Docs & Marketing | `devtools-site` | API snippet hero, benchmarks, changelog, docs link | Astro, Next.js | Planned |
 | 8 | B2B Enterprise Startup | `b2b-platform` | Trust logos, security badges, ROI metrics, demo request | Next.js, Static HTML, Astro | Planned |

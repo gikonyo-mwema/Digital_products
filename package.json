@@ -1,0 +1,25 @@
+{
+  "name": "digital-products-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "templates/*/*"
+  ],
+  "scripts": {
+    "dev:launchkit": "npm run dev --workspace=@dp/launchkit",
+    "build:launchkit": "npm run build --workspace=@dp/launchkit",
+    "bundle:launchkit": "node scripts/bundle.mjs --template=templates/saas-tech/launchkit",
+    "check": "node scripts/check.mjs",
+    "check:quick": "node scripts/check.mjs --skip-build",
+    "hooks:install": "git config core.hooksPath .githooks"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "tailwindcss": "^4.3.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -6,6 +6,9 @@ node_modules/
 .yarn/unplugged
 .yarn/install-state.gz
 
+# Next.js auto-generated types
+next-env.d.ts
+
 # Build & Export Outputs (generated per platform when bundling)
 dist/
 build/

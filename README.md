@@ -61,14 +61,28 @@ See [docs/bundling-guide.md](docs/bundling-guide.md) for the packaging rules and
 - **Versioning:** semantic versioning per template (`v1.0.0`) inside each product's own README/manifest, so updating one template never breaks others.
 - **Releases:** packaged archives live in `dist/` or `releases/` locally and are **never committed to Git**.
 
-## Git Workflow
+## Git Workflow & Quality Pipeline
 
 - `main` holds stable templates and shared packages.
-- Feature/product branches: `template/<slug>` or `pkg/<name>` (e.g., `template/launchpulse`, `pkg/pricing-sections`).
-- Commit messages: short and scoped (e.g., `feat(ui): add responsive navbar`, `feat(saas-tech): scaffold launchpulse`).
+- Feature/product branches: `template/<slug>` or `pkg/<name>` (e.g., `template/launchkit`, `pkg/pricing-sections`).
+- Commit messages: short and scoped (e.g., `feat(ui): add responsive navbar`, `feat(saas-tech): build launchkit`).
+- **Local pre-push hook** (`.githooks/pre-push`): run `npm run hooks:install` once after cloning to automatically run `scripts/check.mjs` before every `git push` (blocks forbidden files/secrets, verifies production builds, runs TypeScript checks, and checks standalone bundles for monorepo leaks).
+- **CI** (`.github/workflows/ci.yml`): runs the same `node scripts/check.mjs` pipeline on GitHub for pushes and pull requests to `main`.
+
+### Common Commands
+
+```bash
+npm install                # Install workspace dependencies
+npm run dev:launchkit      # Start LaunchKit locally
+npm run bundle:launchkit   # Build static export + both buyer zips in dist/
+npm run check              # Run full verification pipeline
+npm run check:quick        # Run fast hygiene + TypeScript checks (skip build)
+npm run hooks:install      # Enable the local .githooks/pre-push hook
+```
 
 ## Next Steps
 
-- [ ] Choose primary authoring stack (e.g., Astro + Tailwind, Next.js + Tailwind, or Vite + React) and add workspace config (`pnpm-workspace.yaml` / `package.json`).
-- [ ] Build foundational tokens (`packages/tokens/`) and core sections (`packages/sections/`).
-- [ ] Ship Template #1 end-to-end (build → bundle → test → publish) to validate the workflow before scaling to 20+.
+- [x] Choose primary authoring stack (**Next.js + Tailwind CSS** with npm workspaces).
+- [x] Build foundational tokens (`packages/tokens/`) and core sections (`packages/sections/`).
+- [x] Build & verify Template #1 (`launchkit` SaaS) with combo bundling (`dist/launchkit-nextjs` + `dist/launchkit-static-html`).
+- [ ] Build Template #2 (`executive-coach`) reusing shared sections with a fresh visual theme.

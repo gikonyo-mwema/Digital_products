@@ -1,0 +1,35 @@
+/* Theme Preset: SaaS Minimal (Light + Dark) */
+
+:root {
+  --dp-bg: #fcfcfd;
+  --dp-surface: #ffffff;
+  --dp-surface-muted: #f4f5f8;
+  --dp-fg: #0b1020;
+  --dp-fg-muted: #4b5565;
+  --dp-fg-subtle: #697586;
+  --dp-border: #e5e7ef;
+  --dp-border-strong: #cdd2df;
+  --dp-accent: #4f46e5;
+  --dp-accent-hover: #4338ca;
+  --dp-accent-soft: #eef2ff;
+  --dp-accent-fg: #ffffff;
+  --dp-grid-line: rgba(15, 23, 42, 0.045);
+  --dp-hero-glow: radial-gradient(60% 50% at 50% 0%, rgba(79, 70, 229, 0.14) 0%, rgba(14, 165, 233, 0.06) 45%, transparent 100%);
+}
+
+.dark {
+  --dp-bg: #08090e;
+  --dp-surface: #0f1119;
+  --dp-surface-muted: #151824;
+  --dp-fg: #f4f6fb;
+  --dp-fg-muted: #a4adc2;
+  --dp-fg-subtle: #78829c;
+  --dp-border: #1e2333;
+  --dp-border-strong: #2d3449;
+  --dp-accent: #6366f1;
+  --dp-accent-hover: #818cf8;
+  --dp-accent-soft: rgba(99, 102, 241, 0.16);
+  --dp-accent-fg: #ffffff;
+  --dp-grid-line: rgba(148, 163, 184, 0.055);
+  --dp-hero-glow: radial-gradient(60% 50% at 50% 0%, rgba(99, 102, 241, 0.22) 0%, rgba(56, 189, 248, 0.08) 45%, transparent 100%);
+}

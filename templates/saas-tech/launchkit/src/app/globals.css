@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@source "../../../../../packages/ui/src";
+@source "../../../../../packages/sections/src";
+@import "@dp/tokens/base.css";
+@import "@dp/tokens/themes/saas-minimal.css";
